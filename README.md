@@ -35,7 +35,7 @@ Uso pessoal e educacional liberado, mas **uso comercial só com autorização da
 
 ---
 
-Sinta-se livre pra usar, remixar e aprender com ele! Se quiser me marcar quando usar, vou amar ver 🤍
+Sinta-se livre pra usar, remixar e aprender com ele!
 =======
 # portifolio
 >>>>>>> d77fb2c095e40c3b5e5b0664dccecef52de34b27
